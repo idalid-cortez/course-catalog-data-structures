@@ -1,0 +1,8 @@
+CSCI100,Introduccion a las Ciencias Computacionales
+CSCI101,Introduccion a la programacion en C++,CSCI100
+CSCI200,Estructuras de datos,CSCI101
+MATH201,Matematicas discretas
+CSCI300,Introduccion a los algoritmos,CSCI200,MATH201
+CSCI301,Programacion avanzada en C++,CSCI101
+CSCI350,Sistemas operativos,CSCI300
+CSCI400,Desarrollo de software a gran escala,CSCI301,CSCI350
